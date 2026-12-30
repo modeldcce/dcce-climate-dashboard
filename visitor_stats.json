@@ -1,14 +1,14 @@
 {
   "timezone": "Asia/Bangkok",
   "start_date": "2026-10-16",
-  "updated_at_th": "2026-12-30 13:25:41 +0700",
+  "updated_at_th": "2026-12-30 22:09:03 +0700",
   "month": {
     "period": "2026-12",
     "unique_visitors": 9,
-    "page_views": 13
+    "page_views": 14
   },
   "lifetime": {
     "unique_visitors": 36,
-    "page_views": 121
+    "page_views": 122
   }
 }
